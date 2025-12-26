@@ -65,7 +65,7 @@ PERSONAL_PORTFOLIO/
 
 ## How to View the Portfolio
 
-1. Clone the repository: git clone 
+1. Clone the repository: git clone https://github.com/Sandhya46-ux/PERSONAL_PORTFOLIO.git
 
 2. Open `index.html` in any web browser.
 
